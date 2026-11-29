@@ -38,7 +38,6 @@ const achievements = [
     },
     {
         title: "MDEV-40336",
-        severity: "HIGH",
         score: "—",
         description:
             "MariaDBにおけるSET SESSION AUTHORIZATIONがパスワード期限切れ制限を回避できてしまうバグの報告",
@@ -53,6 +52,15 @@ const achievements = [
             "RustFS v1.0.0-beta.4のSnowball自動展開機能におけるパストラバーサル + 認可不備によるマルチテナンシー分離回避",
         type: "Vulnerability",
         link: "https://github.com/rustfs/rustfs/security/advisories/GHSA-f4vq-9ffr-m8m3",
+    },
+    {
+        title: "CVE-2026-130399",
+        severity: "MEDIUM",
+        score: "5.3",
+        description:
+            "マイナアプリ（Android）の入力リスト制限不備により、不正なリンク経由でフィッシングやマイナンバーカード情報の窃取につながる問題を報告",
+        type: "Vulnerability",
+        link: "https://jvn.jp/jp/JVN19729125/",
     },
     {
         title: "GHSA-jm6c-h95p-6qhj",
