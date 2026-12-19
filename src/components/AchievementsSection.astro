@@ -1,6 +1,24 @@
 ---
 const achievements = [
     {
+        title: "CVE-2026-125945",
+        severity: "HIGH",
+        score: "7.5",
+        description:
+            "Valkey Sentinelでホスト名の解決と通知を有効にした場合に、ホスト名に含まれる改行で任意の設定を挿入できる問題を報告",
+        type: "Vulnerability",
+        link: "https://github.com/valkey-io/valkey/security/advisories/GHSA-3w5p-w7w2-4553",
+    },
+    {
+        title: "GHSA-8m4q-mprv-2j9v",
+        severity: "MEDIUM",
+        score: "6.5",
+        description:
+            "FrankenPHPの既定のtry_files処理で、Caddyの「%」を含むパスルールを回避し、制限対象のPHPスクリプトを実行できる問題を報告",
+        type: "Vulnerability",
+        link: "https://github.com/php/frankenphp/security/advisories/GHSA-8m4q-mprv-2j9v",
+    },
+    {
         title: "GHSA-hcr9-7hcr-mjm8",
         severity: "MEDIUM",
         score: "5.3",
